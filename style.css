@@ -1,0 +1,122 @@
+/* 全体 */
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #fdfbf4;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* 上部 */
+
+
+.logo {
+  position: absolute;
+  top: 20px;   /* ← さらに上に寄せる */
+  left: 40px;  /* 左寄せ */
+  
+  font-family: 'Fredoka One', cursive;
+  font-size: 2.8rem;   /* 控えめサイズ */
+  font-weight: 400;
+  color: #236483;
+  letter-spacing: 3px;
+
+  /* くっきりした影 */
+  text-shadow:
+    3px 3px 6px rgba(0, 0, 0, 0.5),
+    0 0 10px rgba(0, 0, 0, 0.3);
+  z-index: 2;
+}
+
+.top-area {
+  position: relative;
+  width: 100%;
+  height: 200px; /* オレンジの波全体 */
+  overflow: hidden;
+}
+
+
+.wave-top {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 200px;
+}
+
+
+
+
+/* メインコンテンツ */
+.content {
+  flex: 1;
+}
+
+/* 下部 */
+.bottom-area {
+  position: relative;
+  width: 100%;
+  height: 160px;
+  overflow: hidden;
+}
+
+.wave-bottom {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 160px;
+}
+
+.icons {
+  position: absolute;
+  bottom: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  color: white;
+  font-size: 32px;
+}
+
+.icons i {
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.icons i:hover {
+  transform: scale(1.2);
+}
+
+/* 📱 スマホ対応 */
+@media (max-width: 768px) {
+  .logo {
+    font-size: 2rem;
+  }
+
+  .icons {
+    font-size: 24px;
+    bottom: 12px;
+  }
+}
+
+.custom-icon {
+  width: 40px;
+  height: 40px;
+}
+.custom-icon svg {
+  width: 100%;
+  height: 100%;
+  transform: scale(1.4); 
+  margin-top: 10px; /* 1.0 = 等倍、1.2 = 1.2倍 */
+}
+.fa-search{
+  font-size: 36px;   /* 大きさ調整 */
+  margin-top: 8px;  /* 下げたい分だけ追加 */
+}
+
+
+.fa-cog{
+ font-size: 35px;   
+ margin-top: 14px; 
+}
